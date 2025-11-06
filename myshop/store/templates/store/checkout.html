@@ -1,0 +1,8 @@
+<h1>Checkout</h1>
+<form method="post">
+{% csrf_token %}
+<label>Name:</label><input type="text" name="name"><br>
+<label>Address:</label><input type="text" name="address"><br>
+<button type="submit">Confirm</button>
+</form>
+<a href="{% url 'landing' %}">Home</a>

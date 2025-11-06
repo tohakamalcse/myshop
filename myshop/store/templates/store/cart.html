@@ -1,0 +1,7 @@
+<h1>Shopping Cart</h1>
+<ul>
+{% for p in products %}
+<li>{{ p.name }} - ${{ p.price }}</li>
+{% endfor %}
+</ul>
+<a href="{% url 'checkout' %}">Checkout</a> | <a href="{% url 'landing' %}">Home</a>
